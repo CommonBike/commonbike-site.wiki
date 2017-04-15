@@ -34,7 +34,7 @@ An easy way is to create a Docker container with a git hook combined.
 
 The git hook that will rebuild the Docker container looks like [this](https://github.com/CommonBike/commonbike-site/blob/develop/pre-pro/hooks/post-receive):
 
-#!/bin/bash
+        #!/bin/bash
         deployDir="../deploy"
         buildConfig="--rm=true"
         runConfig="-p 49153:3000"
